@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/bfhl(.*)",
+      "destination": "src/server.js"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "src/server.js"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
